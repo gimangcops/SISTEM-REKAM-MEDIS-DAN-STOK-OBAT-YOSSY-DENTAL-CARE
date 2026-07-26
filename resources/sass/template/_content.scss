@@ -1,0 +1,53 @@
+@use "../variables" as *;
+.content{
+    .content-title{
+        padding:15px 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        .text-title{
+            font-size: 24px;
+            font-weight: 700;
+            color:$primary-template;
+        }
+        .button-create{
+            padding: 8px 10px;
+            font-weight: 700;
+            background-color: $primary-template;
+            color: $tertiary-template;
+            border: none;
+            border-radius: 2px;
+            &:hover{
+                background-color: $secondary-template;
+                color: $primary-template;
+            }
+            &:active{
+                background-color: $secondary-template;
+                color: $tertiary-template;
+            }
+        }
+    }
+    .content-line{
+        height: 3px;
+        background-color: $primary-template;
+        border: none;
+    }
+    .content-container{
+        overflow-x: auto;
+        width: 100%;
+        color:$primary-template;
+        .content-table{
+            width: 100%;
+            .td-button{
+                .button{
+                    width: 20px;
+                    border: none;
+                    padding: 2px;
+                    svg{
+                        width: 100%
+                    }
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,77 @@
+@use "../variables" as *;
+.dashboard-content{
+    .content-title{
+        padding:15px 20px;
+        display: flex;
+        align-items: center;
+        .title-text{
+            font-size: 24px;
+            font-weight: 700;
+            color:$primary-template;
+            margin: 0 15px;
+        }
+        .title-line{
+            border: none;
+            height: 3px;
+            background-color: $primary-template;
+            flex: 1;
+        }
+    }
+    .content-container{
+        margin:20px 0 30px 0;
+        .box-row{
+            display:flex;
+            align-items: center;
+            justify-content: space-evenly;
+            // padding: 0 20px 30px 20px;
+            padding-bottom:30px;
+            .box-item{
+                margin:0 5px;
+                max-width: 200px;
+                background-color: white;
+                flex:1;
+                display: flex;
+                align-items: center;
+                padding: 5px 10px;
+                min-width: 180px;
+                border-radius: 4px;
+                text-decoration: none;
+                border: 1px solid $secondary-template;
+                .item-left{
+                    width: 50%;
+                    svg{
+                        width: 100%;
+                        fill:$primary-template;
+                    }
+                }
+                .item-right{
+                    width: 50%;
+                    .item-counter{
+                        text-align: right;
+                        font-size: 18px;
+                        font-weight: 700;
+                    }
+                    .item-title{
+                        text-align: right;
+                        text-transform: uppercase;
+                        font-size: 12px;
+                        font-weight: 700;
+                    }
+                }
+                &:hover{
+                    background-color: $secondary-template;
+                    border: 1px solid $secondary-template;
+                    .item-left{
+                        svg{
+                            fill: white;
+                        }
+                    }
+                    .item-right{
+                        color:white;
+                    }
+                }
+            }
+
+        }
+    }
+}
